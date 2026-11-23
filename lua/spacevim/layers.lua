@@ -27,8 +27,8 @@ local spsys = require('spacevim.api').import('system')
 function Layers.get_enabled()
   -- Function for getting Vimscript layers which are added by old plugin manager dein by now.
   -- return vim.fn['spacevim#layers#get']()
-  -- TODO: Hardcoded the only new Lua layer by now.
-  return {'codingagent', 'finder'}
+  -- TODO: Hardcoded the new Lua layers by now.
+  return {'codingagent', 'core/finder'}
 end
 
 function Layers.isLoaded(layer)

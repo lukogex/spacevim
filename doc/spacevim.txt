@@ -403,8 +403,8 @@ example:
 >
   g:spacevim_enable_statusline_tag -> enable_statusline_tag
 <
-If the fuzzy finder layer is loaded, users can use key binding `SPC h SPC` to
-fuzzy find the documentation of SpaceVim options.
+Users can use key binding `SPC h SPC` to fuzzy find the documentation of
+SpaceVim options.
 
 ADD CUSTOM PLUGINS
 
