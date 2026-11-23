@@ -300,10 +300,9 @@ function M.close_current_buffer()
   end
 
   local bufnr = vim.api.nvim_get_current_buf()
-
   local idx = index(visiable_bufs, bufnr)
-
   local f = ''
+  
   if vim.api.nvim_buf_get_option(bufnr, 'modified') then
     vim.api.nvim_echo(
       { { 'save changes to "' .. vim.fn.bufname(bufnr) .. '"?  Yes/No/Cancel', 'WarningMsg' } },

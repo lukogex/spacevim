@@ -74,6 +74,7 @@ call spacevim#dev#layers#update()
 | [colorscheme](colorscheme.md) | colorscheme provides a list of colorschemes for spacevim, the default colorscheme is gruvbox with dark theme. |
 | [codingagent](codingagent.md) | This layer provides agentic coding capabilities using opencode.nvim. |
 | [core#banner](core/banner.md) | This layer provides many default banners on the welcome page. |
+| [core#finder](core/finder.md) | This layer provides a heavily customized [telescope](https://github.com/nvim-telescope/telescope.nvim) centric workflow. |
 | [core#statusline](core/statusline.md) | This layer provides a default statusline for Spacevim. |
 | [core#tabline](core/tabline.md) | spacevim core#tabline layer provides a better tabline for Spacevim. |
 | [core](core.md) | Spacevim core layer provides many default key bindings and features. |
@@ -196,7 +197,6 @@ call spacevim#dev#layers#update()
 | [shell](shell/)                                       | This layer provides shell support in spacevim                                                                                                                       |
 | [ssh](ssh/)                                           | This layer provides ssh support in spacevim                                                                                                                         |
 | [sudo](sudo/)                                         | sudo layer provides the ability to read and write files with elevated privileges in spacevim                                                                        |
-| [telescope](telescope.md) | This layer provides a heavily customized [telescope](https://github.com/nvim-telescope/telescope.nvim) centric workflow. |
 | [test](test/)                                         | This layer allows to run tests directly in spacevim                                                                                                                 |
 | [tmux](tmux.md) | This layers adds extensive support for tmux. |
 | [tools#cpicker](tools/cpicker.md) | This layer provides color picker for Spacevim. |

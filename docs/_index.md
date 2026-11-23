@@ -1575,7 +1575,7 @@ Fuzzy finder provides a variety of efficient content searching key bindings, inc
 
 Currently, there is one fuzzy finder layer:
 
-- [`finder`](../layers/finder) core finder layer based on telescope.nvim
+- [`finder`](../layers/core/finder) core finder layer based on telescope.nvim
 
 **Key bindings**
 
