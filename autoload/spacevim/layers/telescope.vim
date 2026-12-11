@@ -49,13 +49,6 @@ endfunction
 
 function! spacevim#layers#telescope#plugins() abort
   let plugins = []
-  if  has('nvim-0.10.0')
-    call add(plugins, [g:_spacevim_root_dir . 'bundle/telescope.nvim-0.1.8', {'merged' : 0, 'loadconf' : 1}])
-  elseif  has('nvim-0.7.2')
-    call add(plugins, [g:_spacevim_root_dir . 'bundle/telescope.nvim-0.1.5', {'merged' : 0, 'loadconf' : 1}])
-  elseif has('nvim-0.7.0')
-    call add(plugins, [g:_spacevim_root_dir . 'bundle/telescope.nvim-0.1.2', {'merged' : 0, 'loadconf' : 1}])
-  endif
   call add(plugins, [g:_spacevim_root_dir . 'bundle/plenary.nvim', {'merged' : 0}])
   call add(plugins, [g:_spacevim_root_dir . 'bundle/telescope-menu', {'merged' : 0}])
   call add(plugins, [g:_spacevim_root_dir . 'bundle/telescope-ctags-outline.nvim', {'merged' : 0}])
@@ -72,16 +65,18 @@ let s:filename = expand('<sfile>:~')
 let s:lnum = expand('<slnum>') + 2
 function! spacevim#layers#telescope#config() abort
 
-  let lnum = expand('<slnum>') + s:lnum - 1
-  call spacevim#mapping#space#def('nnoremap', ['?'], 'Telescope menu menu=CustomKeyMaps default_text=[SPC]',
-        \ ['show-mappings',
-        \ [
-        \ 'SPC ? is to show mappings',
-        \ '',
-        \ 'Definition: ' . s:filename . ':' . lnum,
-        \ ]
-        \ ],
-        \ 1)
+  " Commented out was moved to new lua finder layer.
+
+  " let lnum = expand('<slnum>') + s:lnum - 1
+  " call spacevim#mapping#space#def('nnoremap', ['?'], 'Telescope menu menu=CustomKeyMaps default_text=[SPC]',
+        " \ ['show-mappings',
+        " \ [
+        " \ 'SPC ? is to show mappings',
+        " \ '',
+        " \ 'Definition: ' . s:filename . ':' . lnum,
+        " \ ]
+        " \ ],
+        " \ 1)
 
   let lnum = expand('<slnum>') + s:lnum - 1
   call spacevim#mapping#space#def('nnoremap', ['h', '[SPC]'], 'call call('
@@ -141,17 +136,17 @@ function! spacevim#layers#telescope#config() abort
         \ ],
         \ 1)
 
-  let lnum = expand('<slnum>') + s:lnum - 1
-  call spacevim#mapping#space#def('nnoremap', ['f', 'f'],
-        \ "exe 'Telescope find_files cwd=' . fnamemodify(bufname('%'), ':p:h')",
-        \ ['find-files-in-buffer-directory',
-        \ [
-        \ '[SPC f f] is to find files in the directory of the current buffer',
-        \ '',
-        \ 'Definition: ' . s:filename . ':' . lnum,
-        \ ]
-        \ ]
-        \ , 1)
+  " let lnum = expand('<slnum>') + s:lnum - 1
+  " call spacevim#mapping#space#def('nnoremap', ['f', 'f'],
+        " \ "exe 'Telescope find_files cwd=' . fnamemodify(bufname('%'), ':p:h')",
+        " \ ['find-files-in-buffer-directory',
+        " \ [
+        " \ '[SPC f f] is to find files in the directory of the current buffer',
+        " \ '',
+        " \ 'Definition: ' . s:filename . ':' . lnum,
+        " \ ]
+        " \ ]
+        " \ , 1)
 
   let lnum = expand('<slnum>') + s:lnum - 1
   call spacevim#mapping#space#def('nnoremap', ['p', 'f'],
