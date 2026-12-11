@@ -675,12 +675,8 @@ function! spacevim#mapping#space#init() abort
         \ 1)
 
   "Symbol
-  if has('nvim-0.7.0')
-    nnoremap <silent> <plug>spacevim-plugin-iedit :lua require('spacevim.plugin.iedit').start()<cr>
-    xnoremap <silent> <plug>spacevim-plugin-iedit :lua require('spacevim.plugin.iedit').start(1)<cr>
-  else
-    nnoremap <silent> <plug>spacevim-plugin-iedit :call spacevim#plugins#iedit#start()<cr>
-    xnoremap <silent> <plug>spacevim-plugin-iedit :call spacevim#plugins#iedit#start(1)<cr>
+  nnoremap <silent> <plug>spacevim-plugin-iedit :lua require('spacevim.plugin.iedit').start()<cr>
+  xnoremap <silent> <plug>spacevim-plugin-iedit :lua require('spacevim.plugin.iedit').start(1)<cr>
   endif
   call spacevim#mapping#space#def('nmap', ['s', 'e'], '<plug>spacevim-plugin-iedit',
         \ 'start-iedit-with-all-matches', 0, 1)
@@ -706,15 +702,8 @@ function! spacevim#mapping#space#init() abort
         \ ]
         \ ]
         \ , 1)
-  if has('nvim-0.7.0')
-    call spacevim#mapping#space#def('nnoremap', ['a', 'o'], 'lua require("spacevim.plugin.todo").list()', 'open-todo-manager', 1)
-  else
-    call spacevim#mapping#space#def('nnoremap', ['a', 'o'], 'call spacevim#plugins#todo#list()', 'open-todo-manager', 1)
-  endif
-
-  if has('nvim-0.9.5')
-    call spacevim#mapping#space#def('nnoremap', ['a', 'r'], 'lua require("spacevim.plugin.record-key").toggle()', 'toggle-record-keyboard', 1)
-  endif
+  call spacevim#mapping#space#def('nnoremap', ['a', 'o'], 'lua require("spacevim.plugin.todo").list()', 'open-todo-manager', 1)
+  call spacevim#mapping#space#def('nnoremap', ['a', 'r'], 'lua require("spacevim.plugin.record-key").toggle()', 'toggle-record-keyboard', 1)
 endfunction
 
 function! spacevim#mapping#space#def(m, keys, cmd, desc, is_cmd, ...) abort

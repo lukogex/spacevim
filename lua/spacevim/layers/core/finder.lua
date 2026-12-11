@@ -16,7 +16,7 @@ layer.mappings = function()
 
   -- vim.cmd "call spacevim#mapping#space#def('nnoremap', ['?'], 'Telescope menu menu=CustomKeyMaps default_text=[SPC]', ['show-mappings', [ 'SPC ? is to show mappings', '', 'Definition: ' . s:filename . ':' . lnum, ] ], 1)"
 
-  -- vim.cmd "call spacevim#mapping#space#def('nnoremap', ['f', 'f'], 'Telescope find_files cwd=' . fnamemodify(bufname('%'), ':p:h'), ['find-files-in-buffer-directory', [ '[SPC f f] is to find files in the directory of the current buffer', '', 'Definition: ' . s:filename . ':' . lnum, ] ], 1)"
+  vim.cmd "call spacevim#mapping#space#def('nnoremap', ['f', 'f'], 'Telescope find_files cwd=' . fnamemodify(bufname('%'), ':p:h'), ['find-files-in-buffer-directory', [ '[SPC f f] is to find files in the directory of the current buffer', '', 'Definition: ' . s:filename . ':' . lnum, ] ], 1)"
 
   -- vim.cmd "call spacevim#mapping#space#def('nnoremap', ['a', 'c', 'f'], 'lua require("opencode.context").add_file(expand("%:p"))', 'add-current-file-to-context', 1)"
 end
